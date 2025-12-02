@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+ <html lang="en">
+        <head>
+        <header>
+            <meta charset="utf-8">
+            <title>SWARM | Order</title>
+            <link href="CSS/stylesheet.css" rel="stylesheet" type="text/css">
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Michroma&family=Saira:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        </head>
+        <body>
+            <h1>
+                <a href="index.html">
+                <img src= "Images/Swarmlogo(improved).png" width="70" alt="Swarm Automotive Logo">
+                </a>
+                SWARM Automotives
+            </h1>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="order.html">Order</a></li>
+                </ul>
+            </nav>
+        </header>
+        
+		    <h1><span style="font-family: Michroma, sans-serif;">Order</span></h1>
+
+        <form action="thanks.html" method="post">
+        <fieldset>
+            <div id="youlegend"> 
+                <legend><b><span style="font-family: Michroma, sans-serif;">You:</span></b></legend>
+            </div>
+                <div id="you">
+                    <p><label><b>Name:</b><input required type="text" name="customer"></label></p>
+                        <br>
+                    <p><label><b>Address:</b><input required type="text" name="adress"></label></p>
+                        <br>
+                    <p><label><b>Phone:</b><input required type="tel" name="phone"></label></p>
+                </div>
+        </fieldset>  
+                <br>
+        <fieldset>
+            <div id="yourcarlegend"> 
+                <legend><b><span style="font-family: Michroma, sans-serif;">Your Car:</span></b></legend>
+            </div>
+                <div id="yourcar">           
+                    <p><label><b>Pick up at dealership</b><input type="radio" name="service"></label></p>
+                    <label><b>Delivery</b><input type="radio" name="service"></label>
+                        <br>
+
+    
+                    <p>
+                        <label><b>Make:</b>
+                            <select name="make">
+                                <option value="Skyline">2025 SWARM Skyline</option>
+                                <option selected value="Cyclone MK5">2025 SWARM Cyclone MK5</option>
+                                <option value="Hornet">2025 SWARM Hornet</option>
+                            </select>
+                        </label>
+                    </p>
+                        <br>
+                    <p>
+                        <label><b>Powertrain:</b>
+                            <select name="Powertrain">
+                                <option value="Engine">Engine</option>
+                                <option selected value="Hybrid">Hybrid Engine</option>
+                                <option value="EV">Electric Motor</option>
+                            </select>
+                        </label>
+                    </p>
+                        <br>
+                    <p>
+                        <label><b>Transmission:</b>
+                            <select name="Transmission">
+                                <option value="Manual">Manual</option>
+                                <option selected value="Automatic">Automatic</option>
+                                <option value="Paddle">Paddle</option>
+                            </select>
+                        </label>
+                    </p>
+
+                <p>
+                    <label><b>Winter Package ($200)</b> <input type="checkbox" name="addon1" value="winter"></label>
+                    <label><b>Spoiler Package ($100)</b> <input type="checkbox" name="addon2" value="spoiler"></label>
+                    <label><b>Seat Warmer Package ($250)</b> <input type="checkbox" name="addon3" value="warmer"></label>
+                </p>
+                    <br>   
+                    <label><b>Colour:</b>
+                        <select name="make">
+                            <option value="red">Red</option>
+                            <option value="orange">Orange</option>
+                            <option value="purple">Purple</option>
+                            <option value="blue">Blue</option>
+                            <option selected value="yellow">Yellow</option>
+                            <option value="green">Green</option>
+                            <option value="black">Black</option>
+                            <option value="white">White</option>
+                        </select>
+                    </label> 
+            </div>
+
+            <div id="orderbutton">     
+                <p>
+                    <input type="submit" value="Place Order">
+                </p>
+                </fieldset>
+            </div>
+         </form>
+    </body>
+
+    <footer>Copyright: SWARM International, Tavares Holder. 2025.</footer>
+</html>
